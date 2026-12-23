@@ -1,0 +1,7 @@
+name: astrbot_plugin_bili_whale
+display_name: B站自主浏览
+desc: 按自己的作息和兴趣自主浏览 B 站，通过 QQ 私聊分享喜欢的视频。
+version: v0.2.0
+author: jiyek
+repo: ""
+astrbot_version: ">=4.29.3"
